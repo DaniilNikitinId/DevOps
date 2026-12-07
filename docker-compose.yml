@@ -1,0 +1,9 @@
+services:
+  compare:
+    build: .
+    image: test-3-models:1.0
+    container_name: test-3-models
+    volumes:
+      - ${MODELS_PATH:-./models}:/app/models:ro        # три файла .onnx
+      - ${TEST_DATA_PATH:-./test_data}:/app/test_data:ro # images/ и masks/
+      - ${RESULTS_PATH:-./results}:/app/results          # сюда пишутся результаты

@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.env
+models/*.onnx
+test_data/images/
+test_data/masks/
+results/*
+!results/.gitkeep

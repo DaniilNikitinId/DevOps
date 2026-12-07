@@ -1,0 +1,20 @@
+# точные версии: образ собирается одинаково на любом компьютере
+numpy==2.2.6
+pillow==11.3.0
+onnxruntime==1.22.1
+psutil==7.0.0
+matplotlib==3.10.3
+# зависимости библиотек выше
+coloredlogs==15.0.1
+contourpy==1.4.0
+cycler==0.12.1
+flatbuffers==25.12.19
+fonttools==4.69.1
+humanfriendly==10.0
+kiwisolver==1.5.1
+mpmath==1.3.0
+packaging==26.4
+protobuf==7.36.2
+pyparsing==3.3.3
+python-dateutil==4.0.0
+sympy==1.14.0

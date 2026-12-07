@@ -1,0 +1,9 @@
+.git
+.venv
+__pycache__
+models
+test_data
+results
+*.md
+*.bat
+.env
